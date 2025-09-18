@@ -1,6 +1,6 @@
 # Multi-Tenant Notes (Next.js + MongoDB)
 
-**Objective:** Multi-tenant SaaS Notes application (Acme & Globex tenants supported) with JWT auth, role-based access, subscription gating, and a minimal frontend. Prepared for deployment to Vercel.
+**Objective:** Multi-tenant SaaS Notes application (Acme & Globex tenants supported) with JWT auth, role-based access, subscription gating, and a minimal frontend.
 
 ## Multi-tenancy approach
 This project uses the **shared schema with tenant ID** approach: all tenant-scoped collections (Users, Notes) include a `tenant` ObjectId field referencing the `Tenant` document. This is simple to manage, cost-effective, and ensures strict isolation by always filtering queries by `tenant`.
@@ -50,7 +50,6 @@ This project uses the **shared schema with tenant ID** approach: all tenant-scop
 3. Set Environment Variables in Vercel dashboard:
    - `MONGODB_URI`
    - `JWT_SECRET`
-4. Deploy. Vercel will build the Next.js app and publish it.
 
 ## Notes for evaluators / testers
 - Endpoints are available both under `/api/*` and top-level paths (rewrites included) such as:
