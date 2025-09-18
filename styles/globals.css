@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; margin: 0; padding: 0; }
+.container { max-width: 800px; margin: 40px auto; padding: 20px; }
+input, button, textarea { padding: 8px; margin: 4px 0; width: 100%; box-sizing: border-box; }
+header { display:flex; justify-content:space-between; align-items:center; }
+.note { border:1px solid #ddd; padding:10px; margin-bottom:8px; border-radius:6px; }
+.banner { background:#fffae6; padding:10px; border:1px solid #ffd; margin-bottom:12px; }
